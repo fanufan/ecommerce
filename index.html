@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Student Registration</h2>
+
+    <form>
+
+        <!-- College -->
+        <label for="college">College:</label>
+        <select id="college" name="college">
+            <option value="">Choose College</option>
+            <option value="informatics">Informatics</option>
+            <option value="natural-science">Natural Science</option>
+        </select>
+
+        <br><br>
+
+        <!-- Department -->
+        <label for="department">Department:</label>
+        <select id="department" name="department">
+            <option value="">Choose Department</option>
+            <option value="computer-science">Computer Science</option>
+            <option value="chemistry">Chemistry</option>
+            <option value="it">Information Technology</option>
+            <option value="physics">Physics</option>
+        </select>
+
+        <br><br>
+
+        <!-- Sex -->
+        <label>Sex:</label>
+
+        <input type="radio" id="male" name="sex" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="sex" value="Female">
+        <label for="female">Female</label>
+
+        <br><br>
+
+        <!-- Age -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age">
+
+        <br><br>
+
+        <!-- Birthdate -->
+        <label for="birthdate">Birthdate:</label>
+        <input type="date" id="birthdate" name="birthdate">
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+           <h3></h3>
+   
+    </form>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
